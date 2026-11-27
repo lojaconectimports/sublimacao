@@ -5,10 +5,10 @@
    - Para tirar um produto, apague o bloco { ... } dele.
    ===================================================================== */
 window.LOJA = {
-  nome: "NEON SUBLIMA",                 // nome da sua marca
+  nome: "Conect Imports",               // nome da sua marca
   slogan: "Sua ideia impressa em alta definição.",
-  whatsapp: "5511999999999",            // DDI + DDD + número, só dígitos
-  instagram: "seuinstagram",            // sem o @
+  whatsapp: "5579991228309",            // DDI + DDD + número, só dígitos
+  instagram: "",                        // sem o @ (vazio = não mostra)
   cidade: "Sua cidade - UF",
   prazo: "3 a 7 dias úteis",
   entrega: "Retirada ou entrega a combinar",
